@@ -7,3 +7,7 @@ This repository is used by the SIMET team to help track the base firmware used i
 ## Relevant remarks
 
 Currently, SIMETBOX is based in the OpenWRT Chaos Calmer branch.  The default branch will reflect the branch used by the newest SIMET-provided firmware images, and may change in the future.
+
+Active branches for SIMETBOX:
+* for-15.05  (production)
+* lede-17.01 (alpha)
